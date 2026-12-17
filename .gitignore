@@ -1,0 +1,9 @@
+# Original source CV includes personal contact details. Publish the public copy in assets/.
+/CV_Xie.pdf
+/.DS_Store
+/Thumbs.db
+/desktop.ini
+/tmp/
+/.vscode/
+/.idea/
+__pycache__/
